@@ -1,5 +1,7 @@
 Welcome to the HAController wiki!
 
+[[Device Support]]
+
 ## Major Components Needed ##
 
 * Device Database
