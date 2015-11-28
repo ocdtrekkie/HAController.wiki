@@ -5,8 +5,12 @@ These are devices the code has been tested to work with.
 ### INSTEON via Serial ###
 
 * 2413U - PowerLinc USB Interface
+* 2421 - TriggerLinc _(same as 2843-222)_
 * 2441TH - Thermostat
-* 2477D - SwitchLinc Dual-Band Dimmer
+* 2450 - I/O Linc **as "BuzzLinc"**
+* 2477D - SwitchLinc Dual-Band Dimmer Switch
+* 2477S - SwitchLinc Dual-Band On/Off Switch
+* 2843-222 - Open/Close Sensor _(same as 2421)_
 
 ## Regarding "Service Devices" ##
 
