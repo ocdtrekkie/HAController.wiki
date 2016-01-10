@@ -11,6 +11,7 @@ These are devices the code has been tested to work with.
 * 2477D - SwitchLinc Dual-Band Dimmer Switch
 * 2477S - SwitchLinc Dual-Band On/Off Switch
 * 2843-222 - Open/Close Sensor _(same as 2421)_
+* 2982-222 - Smoke Bridge
 
 ## Regarding "Service Devices" ##
 
