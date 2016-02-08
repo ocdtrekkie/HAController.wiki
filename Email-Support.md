@@ -2,7 +2,7 @@
 
 These are email settings the code has been tested to work with. Feel free to add other major providers if you've verified they work for both POP3 and SMTP.
 
-### Gmail**
+### Gmail
 
 _POP3 Host:_ pop.gmail.com _Port:_ 995
 
