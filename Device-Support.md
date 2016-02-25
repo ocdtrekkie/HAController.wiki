@@ -13,6 +13,10 @@ These are devices the code has been tested to work with.
 * 2843-222 - Open/Close Sensor _(same as 2421)_
 * 2982-222 - Smoke Bridge
 
+## USB Devices ##
+
+* Dream Cheeky 815 WebMail Notifier
+
 ## Regarding "Service Devices" ##
 
 "Service Devices" are home automation devices which aren't intended to be directly accessed by a common local protocol, but require an API call to a proprietary company's server in order to control. **Service devices should be avoided.** Pull requests that contribute support for service devices _will_ be accepted, however platform design will not be compromised to accommodate them. Additionally, service device code must be contained within their own module, and any calls to it elsewhere must be easy to remove.
