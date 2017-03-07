@@ -12,6 +12,7 @@ These are devices the code has been tested to work with.
 * 2477S - SwitchLinc Dual-Band On/Off Switch
 * 2843-222 - Open/Close Sensor _(same as 2421)_
 * 2867-222 - Alert Module
+* 2868-222 - Siren
 * 2982-222 - Smoke Bridge
 
 ## USB Devices ##
