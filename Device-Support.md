@@ -15,8 +15,9 @@ These are devices the code has been tested to work with.
 * 2868-222 - Siren
 * 2982-222 - Smoke Bridge
 
-## USB Devices ##
+### USB Devices ###
 
+* Matrix Orbital LCD or compatible (including Adafruit LCD Backpack)
 * Dream Cheeky 815 WebMail Notifier
 
 ## Regarding "Service Devices" ##
