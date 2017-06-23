@@ -15,6 +15,7 @@ This is a list of standardized commands which should be implemented as closely a
 
 ## Brightness and Color
 
+* Bright (255/255)
 * Soft (190/255)
 * Dim (136/255)
 * Nite (68/255)
