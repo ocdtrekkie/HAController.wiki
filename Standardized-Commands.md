@@ -2,8 +2,8 @@ This is a list of standardized commands which should be implemented as closely a
 
 ## General
 
-* Off
-* On
+* TurnOff
+* TurnOn
 
 * Beep
 * Blink
@@ -15,10 +15,11 @@ This is a list of standardized commands which should be implemented as closely a
 
 ## Brightness and Color
 
-* Bright (255/255)
-* Soft (190/255)
-* Dim (136/255)
-* Nite (68/255)
+* SetBrightness
+* SetBright (255/255)
+* SetSoft (190/255)
+* SetDim (136/255)
+* SetNite (68/255)
 
 * SetColor
 
