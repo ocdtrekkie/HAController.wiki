@@ -2,31 +2,31 @@ This is a list of standardized commands which should be implemented as closely a
 
 ## General
 
-Off
-On
+* Off
+* On
 
-Beep
-Blink
+* Beep
+* Blink
 
-Read
+* Read
 
-Connect
-Link
+* Connect
+* Link
 
 ## Brightness and Color
 
-Soft (190/255)
-Dim (136/255)
-Nite (68/255)
+* Soft (190/255)
+* Dim (136/255)
+* Nite (68/255)
 
-SetColor
+* SetColor
 
 ## Temperature
 
-Auto
-Cool
-Down
-FanOff
-FanOn
-Heat
-Up
+* Auto
+* Cool
+* Down
+* FanOff
+* FanOn
+* Heat
+* Up
